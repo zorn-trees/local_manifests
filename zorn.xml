@@ -4,7 +4,7 @@
   <remote name="snowyquest" fetch="https://gitlab.com/SnowyQuest" revision="main" />
 
   <!-- Device -->
-  <project path="device/xiaomi/sm8650-common" name="android_device_xiaomi_sm8650-common" remote="zorn-trees" />
+  <project path="device/xiaomi/sm8650-common" name="android_device_xiaomi_sm8650-common" remote="zorn-trees" revision="evolution" />
   <project path="device/xiaomi/zorn" name="android_device_xiaomi_zorn" remote="zorn-trees" revision="evolution" />
   <project path="device/xiaomi/zorn-miuicamera" name="android_device_xiaomi_zorn-miuicamera" remote="zorn-trees" />
 
